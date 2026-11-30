@@ -144,3 +144,7 @@
 .premium-product-details small{display:block;color:#68778b;font-size:10px;line-height:1.5}
 @media(max-width:1050px){.premium-products{padding:65px 4%}.premium-product-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}}
 @media(max-width:600px){.premium-products{padding:44px 5%}.premium-products-head{margin-bottom:30px}.premium-products-head h2{font-size:30px}.premium-products-head p{font-size:13px}.premium-product-grid{grid-template-columns:1fr;gap:16px}.premium-product-image{padding:14px}.premium-product-details{padding:17px 19px;min-height:0}.premium-product-details h3{font-size:15px;margin-bottom:15px}.premium-product-inquire{opacity:1;transform:translate(-50%,0);bottom:21px}}
+
+/* Trusted collections: remove the third card and use a clean 2-card layout */
+.screenshot-collections .sbs-collection-grid{grid-template-columns:repeat(2,minmax(0,1fr));max-width:1150px;margin-inline:auto}
+@media(max-width:680px){.screenshot-collections .sbs-collection-grid{grid-template-columns:1fr}}
