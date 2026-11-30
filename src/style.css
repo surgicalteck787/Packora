@@ -106,3 +106,21 @@
 .screenshot-collections .collection-cta{font-size:13px;padding-top:14px}
 @media(max-width:900px){.screenshot-collections .sbs-collection-grid{gap:16px}.screenshot-collections .sbs-collection-card{height:420px}}
 @media(max-width:680px){.screenshot-collections{padding:42px 5%}.screenshot-collections .sbs-collections-head{margin-bottom:26px}.screenshot-collections .sbs-collections-head h2{font-size:31px}.screenshot-collections .sbs-collections-head p{font-size:13px}.screenshot-collections .sbs-collection-grid{grid-template-columns:1fr;gap:14px}.screenshot-collections .sbs-collection-card{height:360px}.screenshot-collections .sbs-collection-overlay{padding:22px}.screenshot-collections .sbs-collection-overlay b{font-size:21px}}
+
+/* Screenshot-inspired curved navy/gold collection mosaic below Trusted Packaging Collections */
+.collection-mosaic{padding:0 3.3% 70px;background:#fff}
+.mosaic-grid{display:grid;grid-template-columns:1fr 1fr 1fr;grid-template-rows:repeat(2,minmax(250px,1fr));gap:28px 20px}
+.mosaic-card{position:relative;overflow:hidden;border-radius:10px;background:#e6e8e3;min-height:250px;padding:0;isolation:isolate}
+.mosaic-left{grid-column:1;grid-row:1/3;min-height:530px}
+.mosaic-top{grid-column:2;grid-row:1}
+.mosaic-bottom{grid-column:2;grid-row:2}
+.mosaic-right{grid-column:3;grid-row:1/3;min-height:530px}
+.mosaic-card img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.mosaic-card:hover img{transform:scale(1.04)}
+.mosaic-wave{position:absolute;left:-10%;right:-10%;bottom:-1px;height:28%;background:#082344;clip-path:polygon(0 28%,20% 5%,42% 20%,65% 0,83% 19%,100% 7%,100% 100%,0 100%);z-index:1}
+.mosaic-wave:before{content:'';position:absolute;inset:0 0 auto;height:7px;background:#c49b4f;clip-path:polygon(0 70%,20% 0,42% 70%,65% 0,83% 70%,100% 0,100% 100%,0 100%)}
+.mosaic-pill{position:absolute;z-index:2;bottom:9%;left:50%;transform:translateX(-50%);width:min(68%,260px);min-height:58px;border-radius:999px;background:white;color:#171717;display:flex;align-items:center;justify-content:center;padding:14px 20px;font-size:16px;font-weight:500;white-space:nowrap;box-shadow:0 3px 15px #00000010}
+.mosaic-top .mosaic-wave,.mosaic-bottom .mosaic-wave{height:36%}
+.mosaic-top .mosaic-pill,.mosaic-bottom .mosaic-pill{bottom:8%}
+@media(max-width:900px){.collection-mosaic{padding:0 4% 55px}.mosaic-grid{gap:16px 12px;grid-template-rows:repeat(2,minmax(220px,1fr))}.mosaic-left,.mosaic-right{min-height:460px}.mosaic-pill{font-size:14px;min-height:48px}}
+@media(max-width:680px){.collection-mosaic{padding:0 5% 42px}.mosaic-grid{display:flex;flex-direction:column;gap:14px}.mosaic-card{height:300px;min-height:300px}.mosaic-top,.mosaic-bottom{height:270px;min-height:270px}.mosaic-wave{height:30%}.mosaic-pill{bottom:7%;min-height:48px;font-size:14px}}
