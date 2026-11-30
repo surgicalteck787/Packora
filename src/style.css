@@ -124,3 +124,23 @@
 .mosaic-top .mosaic-pill,.mosaic-bottom .mosaic-pill{bottom:8%}
 @media(max-width:900px){.collection-mosaic{padding:0 4% 55px}.mosaic-grid{gap:16px 12px;grid-template-rows:repeat(2,minmax(220px,1fr))}.mosaic-left,.mosaic-right{min-height:460px}.mosaic-pill{font-size:14px;min-height:48px}}
 @media(max-width:680px){.collection-mosaic{padding:0 5% 42px}.mosaic-grid{display:flex;flex-direction:column;gap:14px}.mosaic-card{height:300px;min-height:300px}.mosaic-top,.mosaic-bottom{height:270px;min-height:270px}.mosaic-wave{height:30%}.mosaic-pill{bottom:7%;min-height:48px;font-size:14px}}
+
+/* Premium Packaging Solutions product cards modeled on the supplied reference */
+.premium-products{padding:78px 5.2% 85px;background:linear-gradient(135deg,#f1f4f8,#f8f9fb 70%);color:#0e2e61}
+.premium-products-head{text-align:center;margin:0 auto 48px}
+.premium-products-head h2{font-size:clamp(34px,3vw,50px);font-weight:750;letter-spacing:-1.1px;margin:0 0 12px;color:#123568}
+.premium-products-head p{font-size:17px;color:#344d6d;margin:0}
+.gold-rule{display:block;width:70px;height:4px;border-radius:4px;background:linear-gradient(90deg,#b79427,#e4c45f);margin:32px auto 0}
+.premium-product-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px}
+.premium-product-card{border:1px solid #e0e4eb;background:#fff;border-radius:20px;overflow:hidden;box-shadow:0 8px 24px rgba(17,43,81,.05);transition:transform .22s,box-shadow .22s,border-color .22s}
+.premium-product-card:hover{transform:translateY(-5px);border-color:#d6b45b;box-shadow:0 16px 34px rgba(17,43,81,.11)}
+.premium-product-image{position:relative;padding:20px;background:#f5f6f8}
+.premium-product-image img{width:100%;aspect-ratio:1/1;object-fit:cover;display:block}
+.premium-product-inquire{position:absolute;bottom:28px;left:50%;transform:translate(-50%,10px);opacity:0;display:flex;align-items:center;gap:8px;white-space:nowrap;background:#123568;color:white;border-radius:30px;padding:11px 17px;font-size:12px;transition:.22s}
+.premium-product-card:hover .premium-product-inquire{opacity:1;transform:translate(-50%,0)}
+.premium-product-details{padding:22px 24px 25px;min-height:160px}
+.premium-product-details h3{font-size:16px;line-height:1.55;color:#102e5a;font-weight:700;margin:0 0 24px}
+.premium-product-details strong{display:block;font-size:18px;color:#123568;margin-bottom:10px}
+.premium-product-details small{display:block;color:#68778b;font-size:10px;line-height:1.5}
+@media(max-width:1050px){.premium-products{padding:65px 4%}.premium-product-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}}
+@media(max-width:600px){.premium-products{padding:44px 5%}.premium-products-head{margin-bottom:30px}.premium-products-head h2{font-size:30px}.premium-products-head p{font-size:13px}.premium-product-grid{grid-template-columns:1fr;gap:16px}.premium-product-image{padding:14px}.premium-product-details{padding:17px 19px;min-height:0}.premium-product-details h3{font-size:15px;margin-bottom:15px}.premium-product-inquire{opacity:1;transform:translate(-50%,0);bottom:21px}}
