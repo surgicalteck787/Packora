@@ -8,3 +8,12 @@
 
 .blog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.blog-card{background:#fff;border:1px solid #e5e5df}.blog-card img{display:block;width:100%;height:220px;object-fit:cover}.blog-card>div{padding:20px}.blog-card small{font-size:9px;letter-spacing:1.2px;color:#748273}.blog-card h3{font-size:17px;line-height:1.45;font-weight:500;margin:10px 0}.blog-card p{font-size:12px;line-height:1.7;color:#737a73}.blog-card a{font-size:11px;color:#334c3c;display:inline-flex;align-items:center;gap:6px;font-weight:600}.faq-section{background:#f1f1ed}.faq-list{max-width:850px;margin:0 auto}.faq-list details{padding:19px 4px;border-bottom:1px solid #d8dcd5}.faq-list summary{font-size:14px;font-weight:600;cursor:pointer}.faq-list p{font-size:12px;line-height:1.7;color:#747b73;max-width:700px}.nav{gap:22px}
 @media(max-width:680px){.blog-grid{grid-template-columns:1fr}.blog-card img{height:210px}}
+
+/* SBS-inspired wide, editorial hero banner */
+.hero-banner{position:relative;min-height:590px;padding-top:72px;padding-bottom:72px;background:#edf0e9;overflow:hidden;grid-template-columns:1.02fr 1fr;gap:4%;}
+.hero-banner .hero-copy{position:relative;z-index:2;padding-left:2%;}
+.hero-banner h1{font-size:clamp(46px,5.4vw,78px);}
+.hero-banner .hero-image{height:470px;background-image:url('https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=1600&q=90');background-position:center;background-size:cover;border-radius:2px;box-shadow:0 18px 45px #23372918;}
+.hero-banner:before{content:'';position:absolute;left:0;top:0;width:42%;height:100%;background:radial-gradient(ellipse at 20% 30%,#dce6d8 0,transparent 70%);pointer-events:none;}
+.hero-banner .floating-note{left:-22px;}
+@media(max-width:680px){.hero-banner{grid-template-columns:1fr;min-height:0;padding-top:42px;padding-bottom:55px;gap:30px}.hero-banner .hero-image{height:320px}.hero-banner h1{font-size:48px}.hero-banner .hero-copy{padding:0}}
