@@ -90,3 +90,19 @@
 .slider-trustline span{color:#73808a}
 @media(max-width:900px){.slider-content{width:68%;margin-left:3%;padding:28px}.slider-benefits span{gap:5px;padding:5px}.slider-benefits b{font-size:8px}}
 @media(max-width:680px){.bottlera-slider{height:620px;min-height:0;background-position:62% center}.slider-content{width:calc(100% - 34px);margin:25px 17px;padding:27px 20px;background:rgba(250,250,248,.95)}.slider-content h1{font-size:49px;letter-spacing:-1.8px}.slider-benefits{grid-template-columns:repeat(2,1fr);margin:22px 0}.slider-benefits span{border-right:0;border-bottom:1px solid #d8dcda;justify-content:flex-start;min-height:48px}.slider-benefits span:nth-child(odd){border-right:1px solid #d8dcda}.slider-cta{gap:8px}.slider-cta .primary,.slider-cta .secondary{font-size:11px;min-height:43px;padding:0 12px}.slider-trustline{display:block;margin-top:16px}.slider-trustline span{display:block;margin-top:5px}}
+
+/* Screenshot-inspired collections block directly below the hero */
+.screenshot-collections{padding:68px 3.3% 75px;background:#fff}
+.screenshot-collections .sbs-collections-head{max-width:900px;margin-bottom:48px}
+.screenshot-collections .sbs-collections-head h2{font-family:inherit;font-size:clamp(34px,3.1vw,50px);font-weight:400;letter-spacing:-1px;color:#171717;margin:0 0 12px}
+.screenshot-collections .sbs-collections-head h2 em{font-family:inherit;color:inherit}
+.screenshot-collections .sbs-collections-head p{font-size:17px;color:#44515d}
+.screenshot-collections .sbs-collection-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.screenshot-collections .sbs-collection-card{height:clamp(430px,42vw,610px);border-radius:11px}
+.screenshot-collections .sbs-collection-card img{object-position:center;transition:transform .55s}
+.screenshot-collections .sbs-collection-card:hover img{transform:scale(1.035)}
+.screenshot-collections .sbs-collection-overlay{background:linear-gradient(0deg,rgba(12,28,48,.76),transparent 45%);padding:28px}
+.screenshot-collections .sbs-collection-overlay b{font-size:clamp(18px,1.8vw,26px);font-weight:500;margin:0 0 14px}
+.screenshot-collections .collection-cta{font-size:13px;padding-top:14px}
+@media(max-width:900px){.screenshot-collections .sbs-collection-grid{gap:16px}.screenshot-collections .sbs-collection-card{height:420px}}
+@media(max-width:680px){.screenshot-collections{padding:42px 5%}.screenshot-collections .sbs-collections-head{margin-bottom:26px}.screenshot-collections .sbs-collections-head h2{font-size:31px}.screenshot-collections .sbs-collections-head p{font-size:13px}.screenshot-collections .sbs-collection-grid{grid-template-columns:1fr;gap:14px}.screenshot-collections .sbs-collection-card{height:360px}.screenshot-collections .sbs-collection-overlay{padding:22px}.screenshot-collections .sbs-collection-overlay b{font-size:21px}}
